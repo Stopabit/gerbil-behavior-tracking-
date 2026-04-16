@@ -1,5 +1,7 @@
 
 
+import multiprocessing
+
 from gui.main_window import GerbilOFTApp
 
 
@@ -10,4 +12,5 @@ def main() -> None:
 
 
 if __name__ == "__main__":
+    multiprocessing.freeze_support()  # required on Windows when bundled as .exe
     main()

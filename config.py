@@ -2,14 +2,24 @@
 
 from __future__ import annotations
 
+import os
 from dataclasses import dataclass, field
 from pathlib import Path
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 
-# Default DLC project provided by the user; falls back to the local stub if missing.
-DEFAULT_DLC_PROJECT = Path("/Users/stopabit/Documents/Lab Population Ecology/DLC_projects/GerbilOFT-Stopabit-2025-11-23")
+# DLC project path: set GERBIL_DLC_PROJECT env var to override.
+# Falls back to the bundled stub under models/DLC if nothing is configured.
+def _resolve_dlc_project() -> Path:
+    env = os.environ.get("GERBIL_DLC_PROJECT")
+    if env:
+        return Path(env)
+    # Legacy macOS path — kept for convenience on the original machine.
+    legacy = Path("/Users/stopabit/Documents/Lab Population Ecology/DLC_projects/GerbilOFT-Stopabit-2025-11-23")
+    if legacy.exists():
+        return legacy
+    return PROJECT_ROOT / "models" / "DLC"
 
 
 @dataclass
@@ -20,8 +30,11 @@ class Paths:
     temp_frames: Path = data_root / "temp_frames"
     sessions: Path = data_root / "sessions"
     models: Path = PROJECT_ROOT / "models"
-    dlc_project: Path = DEFAULT_DLC_PROJECT if DEFAULT_DLC_PROJECT.exists() else models / "DLC"
-    dlc_config: Path = dlc_project / "config.yaml"
+    dlc_project: Path = field(default_factory=_resolve_dlc_project)
+    dlc_config: Path = field(init=False)
+
+    def __post_init__(self) -> None:
+        self.dlc_config = self.dlc_project / "config.yaml"
 
 
 @dataclass

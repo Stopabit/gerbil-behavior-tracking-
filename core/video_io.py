@@ -2,11 +2,30 @@
 
 from __future__ import annotations
 
+import sys
 from pathlib import Path
 from typing import Generator, Sequence, Tuple
 
 import numpy as np
 import pandas as pd
+
+
+def _mp4_fourcc():
+    """Return the best available fourcc for .mp4 output on the current OS.
+
+    Windows lacks the mp4v encoder in most OpenCV builds; avc1/H.264 via the
+    Microsoft Media Foundation backend works reliably there.  On macOS/Linux
+    mp4v is the safe default.
+    """
+    try:
+        import cv2
+    except ImportError:
+        return None
+    if sys.platform == "win32":
+        # Try avc1 (H.264 via MF); fall back to XVID in an .avi container if
+        # the caller cannot rename the file — the pipeline ignores a None return.
+        return cv2.VideoWriter_fourcc(*"avc1")
+    return cv2.VideoWriter_fourcc(*"mp4v")
 
 
 class VideoReader:
@@ -100,9 +119,13 @@ def render_keypoints_video(
         fps = cap.get(cv2.CAP_PROP_FPS) or 30.0
     width = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
     height = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+    fourcc = _mp4_fourcc()
+    if fourcc is None:
+        cap.release()
+        return None
     writer = cv2.VideoWriter(
         str(output_path),
-        cv2.VideoWriter_fourcc(*"mp4v"),
+        fourcc,
         fps,
         (width, height),
     )
