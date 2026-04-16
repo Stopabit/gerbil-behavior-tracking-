@@ -14,8 +14,23 @@ build/
 venv/
 env/
 
-# Data & sessions (large files, generated outputs)
-data/sessions/
+# Data & sessions — ignore heavy files, keep calibration.json + arena.json
+# Note: session folder names end in .MP4 — do NOT add *.mp4 / *.MP4 at the
+# sessions/** level: macOS is case-insensitive and those patterns would match
+# the directory names themselves, causing git to ignore all their contents.
+# Video copies and labeled output are ignored via per-session .gitignore files.
+data/sessions/**/*.mov
+data/sessions/**/*.avi
+data/sessions/**/*.mkv
+data/sessions/**/*.h5
+data/sessions/**/*.pickle
+data/sessions/**/*.png
+data/sessions/**/tracks_processed.csv
+data/sessions/**/*DLC_*.csv
+data/sessions/**/dlc/
+data/sessions/**/tracking/
+data/sessions/**/metrics/
+data/sessions/**/figures/
 data/temp_frames/
 
 # DLC model weights (large binaries)

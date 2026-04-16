@@ -1,0 +1,12 @@
+# Ignore video copies and heavy pipeline outputs in this session folder.
+# JSON files (calibration.json, arena.json) are still tracked.
+*.MP4
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.h5
+*.pickle
+*.png
+*DLC_*.csv
+tracks_processed.csv
