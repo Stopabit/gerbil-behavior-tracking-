@@ -1,3 +1,4 @@
+# Core dependencies — install with: pip install -r requirements.txt
 numpy>=1.24
 pandas>=1.5
 matplotlib>=3.6
@@ -6,3 +7,11 @@ PySide6>=6.6
 pyyaml>=6.0
 scikit-image>=0.20
 scipy>=1.10
+
+# DeepLabCut is NOT listed here because the correct variant depends on your
+# hardware (CPU-only vs. GPU/CUDA).  Install it separately BEFORE running:
+#
+#   CPU:  pip install deeplabcut
+#   GPU:  pip install "deeplabcut[tf]"   # then install matching CUDA + cuDNN
+#
+# Tested with deeplabcut >= 2.3.  See README.md for full setup instructions.
