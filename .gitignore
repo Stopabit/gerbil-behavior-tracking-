@@ -33,8 +33,10 @@ data/sessions/**/metrics/
 data/sessions/**/figures/
 data/temp_frames/
 
-# DLC model weights (large binaries)
-models/DLC/
+# DLC project — ignore training data and eval outputs, keep model weights
+models/DLC/labeled-data/
+models/DLC/evaluation-results/
+models/DLC/videos/
 
 # macOS
 .DS_Store

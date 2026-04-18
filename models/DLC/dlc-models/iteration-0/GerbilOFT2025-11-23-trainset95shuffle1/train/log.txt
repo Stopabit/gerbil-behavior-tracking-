@@ -1,0 +1,214 @@
+2025-12-17 22:28:24 Config:
+{'all_joints': [[0], [1], [2], [3], [4], [5], [6], [7], [8], [9]],
+ 'all_joints_names': ['nose',
+                      'head_top',
+                      'paw_front_left',
+                      'paw_front_right',
+                      'paw_back_left',
+                      'paw_back_right',
+                      'body_mid',
+                      'tail_base',
+                      'tail_mid',
+                      'tail_tip'],
+ 'alpha_r': 0.02,
+ 'apply_prob': 0.5,
+ 'batch_size': 1,
+ 'contrast': {'clahe': True,
+              'claheratio': 0.1,
+              'histeq': True,
+              'histeqratio': 0.1},
+ 'convolution': {'edge': False,
+                 'emboss': {'alpha': [0.0, 1.0], 'strength': [0.5, 1.5]},
+                 'embossratio': 0.1,
+                 'sharpen': False,
+                 'sharpenratio': 0.3},
+ 'crop_pad': 0,
+ 'cropratio': 0.4,
+ 'dataset': 'training-datasets/iteration-0/UnaugmentedDataSet_GerbilOFT2025-11-23/GerbilOFT_Stopabit95shuffle1.mat',
+ 'dataset_type': 'imgaug',
+ 'decay_steps': 30000,
+ 'deterministic': False,
+ 'display_iters': 1000,
+ 'fg_fraction': 0.25,
+ 'global_scale': 0.8,
+ 'init_weights': '/opt/anaconda3/envs/dlc-env/lib/python3.9/site-packages/deeplabcut/pose_estimation_tensorflow/models/pretrained/resnet_v1_50.ckpt',
+ 'intermediate_supervision': False,
+ 'intermediate_supervision_layer': 12,
+ 'location_refinement': True,
+ 'locref_huber_loss': True,
+ 'locref_loss_weight': 0.05,
+ 'locref_stdev': 7.2801,
+ 'log_dir': 'log',
+ 'lr_init': 0.0005,
+ 'max_input_size': 1500,
+ 'mean_pixel': [123.68, 116.779, 103.939],
+ 'metadataset': 'training-datasets/iteration-0/UnaugmentedDataSet_GerbilOFT2025-11-23/Documentation_data-GerbilOFT_95shuffle1.pickle',
+ 'min_input_size': 64,
+ 'mirror': False,
+ 'multi_stage': False,
+ 'multi_step': [[0.005, 10000],
+                [0.02, 430000],
+                [0.002, 730000],
+                [0.001, 1030000]],
+ 'net_type': 'resnet_50',
+ 'num_joints': 10,
+ 'optimizer': 'sgd',
+ 'pairwise_huber_loss': False,
+ 'pairwise_predict': False,
+ 'partaffinityfield_predict': False,
+ 'pos_dist_thresh': 17,
+ 'project_path': '',
+ 'regularize': False,
+ 'rotation': 25,
+ 'rotratio': 0.4,
+ 'save_iters': 50000,
+ 'scale_jitter_lo': 0.5,
+ 'scale_jitter_up': 1.25,
+ 'scoremap_dir': 'test',
+ 'shuffle': True,
+ 'snapshot_prefix': '/Users/stopabit/Documents/Lab Population '
+                    'Ecology/DLC_projects/GerbilOFT-Stopabit-2025-11-23/dlc-models/iteration-0/GerbilOFT2025-11-23-trainset95shuffle1/train/snapshot',
+ 'stride': 8.0,
+ 'weigh_negatives': False,
+ 'weigh_only_present_joints': False,
+ 'weigh_part_predictions': False,
+ 'weight_decay': 0.0001}
+2025-12-28 14:31:52 Config:
+{'all_joints': [[0], [1], [2], [3], [4], [5], [6], [7], [8], [9]],
+ 'all_joints_names': ['nose',
+                      'head_top',
+                      'paw_front_left',
+                      'paw_front_right',
+                      'paw_back_left',
+                      'paw_back_right',
+                      'body_mid',
+                      'tail_base',
+                      'tail_mid',
+                      'tail_tip'],
+ 'alpha_r': 0.02,
+ 'apply_prob': 0.5,
+ 'batch_size': 1,
+ 'contrast': {'clahe': True,
+              'claheratio': 0.1,
+              'histeq': True,
+              'histeqratio': 0.1},
+ 'convolution': {'edge': False,
+                 'emboss': {'alpha': [0.0, 1.0], 'strength': [0.5, 1.5]},
+                 'embossratio': 0.1,
+                 'sharpen': False,
+                 'sharpenratio': 0.3},
+ 'crop_pad': 0,
+ 'cropratio': 0.4,
+ 'dataset': 'training-datasets/iteration-0/UnaugmentedDataSet_GerbilOFT2025-11-23/GerbilOFT_Stopabit95shuffle1.mat',
+ 'dataset_type': 'imgaug',
+ 'decay_steps': 30000,
+ 'deterministic': False,
+ 'display_iters': 1000,
+ 'fg_fraction': 0.25,
+ 'global_scale': 0.8,
+ 'init_weights': '/opt/anaconda3/envs/dlc-env/lib/python3.9/site-packages/deeplabcut/pose_estimation_tensorflow/models/pretrained/resnet_v1_50.ckpt',
+ 'intermediate_supervision': False,
+ 'intermediate_supervision_layer': 12,
+ 'location_refinement': True,
+ 'locref_huber_loss': True,
+ 'locref_loss_weight': 0.05,
+ 'locref_stdev': 7.2801,
+ 'log_dir': 'log',
+ 'lr_init': 0.0005,
+ 'max_input_size': 1500,
+ 'mean_pixel': [123.68, 116.779, 103.939],
+ 'metadataset': 'training-datasets/iteration-0/UnaugmentedDataSet_GerbilOFT2025-11-23/Documentation_data-GerbilOFT_95shuffle1.pickle',
+ 'min_input_size': 64,
+ 'mirror': False,
+ 'multi_stage': False,
+ 'multi_step': [[0.005, 10000],
+                [0.02, 430000],
+                [0.002, 730000],
+                [0.001, 1030000]],
+ 'net_type': 'resnet_50',
+ 'num_joints': 10,
+ 'optimizer': 'sgd',
+ 'pairwise_huber_loss': False,
+ 'pairwise_predict': False,
+ 'partaffinityfield_predict': False,
+ 'pos_dist_thresh': 17,
+ 'project_path': '/Users/stopabit/Documents/Lab Population '
+                 'Ecology/DLC_projects/GerbilOFT-Stopabit-2025-11-23',
+ 'regularize': False,
+ 'rotation': 25,
+ 'rotratio': 0.4,
+ 'save_iters': 50000,
+ 'scale_jitter_lo': 0.5,
+ 'scale_jitter_up': 1.25,
+ 'scoremap_dir': 'test',
+ 'shuffle': True,
+ 'snapshot_prefix': '/Users/stopabit/Documents/Lab Population '
+                    'Ecology/DLC_projects/GerbilOFT-Stopabit-2025-11-23/dlc-models/iteration-0/GerbilOFT2025-11-23-trainset95shuffle1/train/snapshot',
+ 'stride': 8.0,
+ 'weigh_negatives': False,
+ 'weigh_only_present_joints': False,
+ 'weigh_part_predictions': False,
+ 'weight_decay': 0.0001}
+2025-12-28 15:11:49 iteration: 1000 loss: 0.0199 lr: 0.0001
+2025-12-28 15:51:43 iteration: 2000 loss: 0.0117 lr: 0.0001
+2025-12-28 16:30:52 iteration: 3000 loss: 0.0105 lr: 0.0001
+2025-12-28 17:09:25 iteration: 4000 loss: 0.0096 lr: 0.0001
+2025-12-28 17:48:50 iteration: 5000 loss: 0.0095 lr: 0.0001
+2025-12-28 18:26:10 iteration: 6000 loss: 0.0085 lr: 0.0001
+2025-12-28 19:05:03 iteration: 7000 loss: 0.0085 lr: 0.0001
+2025-12-28 19:43:48 iteration: 8000 loss: 0.0079 lr: 5e-05
+2025-12-28 20:23:26 iteration: 9000 loss: 0.0071 lr: 5e-05
+2025-12-28 21:02:39 iteration: 10000 loss: 0.0067 lr: 5e-05
+2025-12-28 21:42:55 iteration: 11000 loss: 0.0067 lr: 5e-05
+2025-12-28 22:22:09 iteration: 12000 loss: 0.0064 lr: 5e-05
+2025-12-28 23:01:34 iteration: 13000 loss: 0.0056 lr: 1e-05
+2025-12-28 23:40:21 iteration: 14000 loss: 0.0053 lr: 1e-05
+2025-12-29 00:19:41 iteration: 15000 loss: 0.0055 lr: 1e-05
+2025-12-29 00:58:51 iteration: 16000 loss: 0.0050 lr: 1e-05
+2025-12-29 01:37:50 iteration: 17000 loss: 0.0051 lr: 1e-05
+2025-12-29 02:17:23 iteration: 18000 loss: 0.0051 lr: 1e-05
+2025-12-29 02:56:02 iteration: 19000 loss: 0.0049 lr: 1e-05
+2025-12-29 03:34:11 iteration: 20000 loss: 0.0048 lr: 1e-05
+2025-12-29 04:12:41 iteration: 21000 loss: 0.0047 lr: 1e-05
+2025-12-29 04:50:58 iteration: 22000 loss: 0.0046 lr: 1e-05
+2025-12-29 05:29:24 iteration: 23000 loss: 0.0047 lr: 1e-05
+2025-12-29 06:08:10 iteration: 24000 loss: 0.0045 lr: 1e-05
+2025-12-29 06:47:30 iteration: 25000 loss: 0.0045 lr: 1e-05
+2025-12-29 07:25:47 iteration: 26000 loss: 0.0043 lr: 1e-05
+2025-12-29 08:05:15 iteration: 27000 loss: 0.0043 lr: 1e-05
+2025-12-29 08:44:26 iteration: 28000 loss: 0.0043 lr: 1e-05
+2025-12-29 09:24:10 iteration: 29000 loss: 0.0043 lr: 1e-05
+2025-12-29 10:04:40 iteration: 30000 loss: 0.0042 lr: 1e-05
+2025-12-29 10:49:09 iteration: 31000 loss: 0.0042 lr: 1e-05
+2025-12-29 11:33:00 iteration: 32000 loss: 0.0043 lr: 1e-05
+2025-12-29 12:13:47 iteration: 33000 loss: 0.0041 lr: 1e-05
+2025-12-29 12:54:07 iteration: 34000 loss: 0.0040 lr: 1e-05
+2025-12-29 13:32:59 iteration: 35000 loss: 0.0040 lr: 1e-05
+2025-12-29 14:12:52 iteration: 36000 loss: 0.0039 lr: 1e-05
+2025-12-29 14:53:45 iteration: 37000 loss: 0.0039 lr: 1e-05
+2025-12-29 15:33:40 iteration: 38000 loss: 0.0038 lr: 1e-05
+2025-12-29 16:14:35 iteration: 39000 loss: 0.0039 lr: 1e-05
+2025-12-29 16:56:37 iteration: 40000 loss: 0.0038 lr: 1e-05
+2025-12-29 17:38:01 iteration: 41000 loss: 0.0038 lr: 1e-05
+2025-12-29 18:18:46 iteration: 42000 loss: 0.0037 lr: 1e-05
+2025-12-29 19:01:36 iteration: 43000 loss: 0.0037 lr: 1e-05
+2025-12-29 19:42:51 iteration: 44000 loss: 0.0037 lr: 1e-05
+2025-12-29 20:35:55 iteration: 45000 loss: 0.0036 lr: 1e-05
+2025-12-29 21:36:45 iteration: 46000 loss: 0.0036 lr: 1e-05
+2025-12-29 22:17:14 iteration: 47000 loss: 0.0036 lr: 1e-05
+2025-12-29 22:58:47 iteration: 48000 loss: 0.0036 lr: 1e-05
+2025-12-29 23:38:44 iteration: 49000 loss: 0.0036 lr: 1e-05
+2025-12-30 00:19:23 iteration: 50000 loss: 0.0034 lr: 1e-05
+2025-12-30 00:58:04 iteration: 51000 loss: 0.0035 lr: 1e-05
+2025-12-30 01:36:15 iteration: 52000 loss: 0.0033 lr: 1e-05
+2025-12-30 02:15:05 iteration: 53000 loss: 0.0034 lr: 1e-05
+2025-12-30 02:52:11 iteration: 54000 loss: 0.0034 lr: 1e-05
+2025-12-30 03:30:19 iteration: 55000 loss: 0.0033 lr: 1e-05
+2025-12-30 04:09:38 iteration: 56000 loss: 0.0034 lr: 1e-05
+2025-12-30 04:48:04 iteration: 57000 loss: 0.0033 lr: 1e-05
+2025-12-30 05:26:02 iteration: 58000 loss: 0.0033 lr: 1e-05
+2025-12-30 06:04:00 iteration: 59000 loss: 0.0032 lr: 1e-05
+2025-12-30 06:42:53 iteration: 60000 loss: 0.0033 lr: 1e-05
+2025-12-30 07:21:34 iteration: 61000 loss: 0.0033 lr: 1e-05
+2025-12-30 08:00:51 iteration: 62000 loss: 0.0032 lr: 1e-05
+2025-12-30 08:40:40 iteration: 63000 loss: 0.0034 lr: 1e-05

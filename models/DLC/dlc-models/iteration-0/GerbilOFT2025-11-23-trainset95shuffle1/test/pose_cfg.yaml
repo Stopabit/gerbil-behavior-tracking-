@@ -1,0 +1,31 @@
+all_joints:
+- - 0
+- - 1
+- - 2
+- - 3
+- - 4
+- - 5
+- - 6
+- - 7
+- - 8
+- - 9
+all_joints_names:
+- nose
+- head_top
+- paw_front_left
+- paw_front_right
+- paw_back_left
+- paw_back_right
+- body_mid
+- tail_base
+- tail_mid
+- tail_tip
+dataset: training-datasets/iteration-0/UnaugmentedDataSet_GerbilOFT2025-11-23/GerbilOFT_Stopabit95shuffle1.mat
+project_path: "/Users/stopabit/Documents/Lab Population Ecology/DLC_projects/GerbilOFT-Stopabit-2025-11-23"
+global_scale: 0.8
+init_weights: /opt/anaconda3/envs/dlc-env/lib/python3.9/site-packages/deeplabcut/pose_estimation_tensorflow/models/pretrained/resnet_v1_50.ckpt
+location_refinement: true
+locref_stdev: 7.2801
+net_type: resnet_50
+num_joints: 10
+scoremap_dir: test

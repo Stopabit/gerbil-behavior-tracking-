@@ -1,0 +1,91 @@
+    # Project definitions (do not edit)
+Task: GerbilOFT
+scorer: Stopabit
+date: '2025-11-23'
+multianimalproject: false
+identity:
+
+    # Project path (change when moving around)
+project_path: /Users/stopabit/Documents/Lab Population 
+  Ecology/DLC_projects/GerbilOFT-Stopabit-2025-11-23
+
+    # Annotation data set configuration (and individual video cropping parameters)
+video_sets:
+  ? /Users/stopabit/Documents/Lab Population 
+    Ecology/DLC_projects/GerbilOFT-Stopabit-2025-11-23/videos/Vido Model 
+    training MM.mp4
+  : crop: 0, 1920, 0, 1080
+
+# Body parts (MUST match CSV exactly)
+bodyparts:
+- nose
+- head_top
+- paw_front_left
+- paw_front_right
+- paw_back_left
+- paw_back_right
+- body_mid
+- tail_base
+- tail_mid
+- tail_tip
+
+# Skeleton (optional, safe to keep minimal)
+
+    # Fraction of video to start/stop when extracting frames for labeling/refinement
+
+    # Fraction of video to start/stop when extracting frames for labeling/refinement
+
+    # Fraction of video to start/stop when extracting frames for labeling/refinement
+
+    # Fraction of video to start/stop when extracting frames for labeling/refinement
+
+    # Fraction of video to start/stop when extracting frames for labeling/refinement
+
+    # Fraction of video to start/stop when extracting frames for labeling/refinement
+
+    # Fraction of video to start/stop when extracting frames for labeling/refinement
+start:
+stop:
+numframes2pick: 649
+
+    # Plotting configuration
+skeleton:
+- [nose, head_top]
+- [head_top, body_mid]
+- [body_mid, paw_front_left]
+- [body_mid, paw_front_right]
+- [body_mid, paw_back_left]
+- [body_mid, paw_back_right]
+- [body_mid, tail_base]
+- [tail_base, tail_mid]
+- [tail_mid, tail_tip]
+
+# Training configuration
+skeleton_color:
+pcutoff: 0.6
+dotsize: 4
+alphavalue: 0.7
+colormap: jet
+
+    # Training,Evaluation and Analysis configuration
+TrainingFraction:
+- 0.95
+
+iteration: 0
+default_net_type: resnet_50
+default_augmenter: imgaug
+snapshotindex: -1
+batch_size: 8
+
+    # Cropping Parameters (for analysis and outlier frame detection)
+cropping: false
+    #if cropping is true for analysis, then set the values here:
+x1: 0
+x2: 1920
+y1: 0
+y2: 1080
+
+    # Refinement configuration (parameters from annotation dataset configuration also relevant in this stage)
+corner2move2:
+move2corner:
+rescale: 1.0

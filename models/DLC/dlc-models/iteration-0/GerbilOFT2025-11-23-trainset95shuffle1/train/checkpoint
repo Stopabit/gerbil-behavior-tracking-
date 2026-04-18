@@ -1,0 +1,2 @@
+model_checkpoint_path: "/Users/stopabit/Documents/Lab Population Ecology/DLC_projects/GerbilOFT-Stopabit-2025-11-23/dlc-models/iteration-0/GerbilOFT2025-11-23-trainset95shuffle1/train/snapshot-50000"
+all_model_checkpoint_paths: "/Users/stopabit/Documents/Lab Population Ecology/DLC_projects/GerbilOFT-Stopabit-2025-11-23/dlc-models/iteration-0/GerbilOFT2025-11-23-trainset95shuffle1/train/snapshot-50000"
