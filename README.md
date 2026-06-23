@@ -56,8 +56,8 @@ All videos are processed **sequentially** (one at a time) so GPU/CPU is not over
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Stopabit/OFT.git
-cd OFT
+git clone https://github.com/Stopabit/gerbil-behavior-tracking-.git
+cd gerbil-behavior-tracking-
 ```
 
 ### 2. Create a virtual environment (recommended)
